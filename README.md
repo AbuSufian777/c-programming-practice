@@ -11,6 +11,7 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `digit_sum.c` | Calculates the sum of digits of a number |
 | `array_basics.c` | Sum, maximum and even count of an array |
 | `pattern.c` | Prints a right-angle triangle pattern |
+| `reverse_number.c` | Reverses a number, e.g. 1234 becomes 4321 |
 
 ## How to run
 
