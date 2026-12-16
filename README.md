@@ -1,6 +1,6 @@
 # C Programming Practice
 
-Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) at United International University.
+Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) at United International University. I am now adding C++ programs in the `cpp` folder as I learn data structures and algorithms.
 
 ## Programs
 
@@ -28,10 +28,23 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `vowel_consonant.c` | Checks whether a letter is a vowel or consonant |
 | `count_vowels_string.c` | Counts vowels in a string |
 | `bubble_sort.c` | Sorts numbers using bubble sort |
+| `linear_search.c` | Searches for a number in an array using linear search |
+| `cpp/binary_search.cpp` | Searches a sorted array using binary search |
+| `cpp/selection_sort.cpp` | Sorts numbers using selection sort |
+| `cpp/stack_class.cpp` | Stack implemented with a class (push, pop, peek) |
+| `cpp/queue_class.cpp` | Queue implemented with a class (enqueue, dequeue) |
+| `cpp/linked_list.cpp` | Singly linked list with insert and delete |
+| `cpp/merge_sort.cpp` | Sorts numbers using merge sort (divide and conquer) |
+| `cpp/binary_search_tree.cpp` | Binary search tree with insert, search and inorder traversal |
+| `cpp/dijkstra_shortest_path.cpp` | Shortest paths in a weighted graph using Dijkstra's algorithm |
+| `cpp/infix_to_postfix.cpp` | Converts an infix expression to postfix using a stack |
+| `cpp/knapsack_dp.cpp` | 0/1 knapsack problem solved with dynamic programming |
 
 ## How to run
 
 Compile with GCC: `gcc series_sum.c -o series_sum` then run `./series_sum`
+
+For the C++ programs, compile with G++: `g++ cpp/merge_sort.cpp -o merge_sort` then run `./merge_sort`
 
 ## Author
 
