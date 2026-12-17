@@ -1,6 +1,6 @@
 # C Programming Practice
 
-Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) at United International University. I am now adding C++ programs in the `cpp` folder as I learn data structures and algorithms.
+Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) at United International University.
 
 ## Programs
 
@@ -39,6 +39,16 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `cpp/dijkstra_shortest_path.cpp` | Shortest paths in a weighted graph using Dijkstra's algorithm |
 | `cpp/infix_to_postfix.cpp` | Converts an infix expression to postfix using a stack |
 | `cpp/knapsack_dp.cpp` | 0/1 knapsack problem solved with dynamic programming |
+| `cpp/quick_sort.cpp` | Sorts numbers using quick sort |
+| `cpp/bfs_traversal.cpp` | Breadth first search traversal of a graph |
+| `cpp/dfs_traversal.cpp` | Depth first search traversal of a graph |
+| `cpp/heap_sort.cpp` | Sorts numbers using heap sort |
+| `cpp/prim_mst.cpp` | Minimum spanning tree using Prim's algorithm |
+| `cpp/kruskal_mst.cpp` | Minimum spanning tree using Kruskal's algorithm |
+| `cpp/longest_common_subsequence.cpp` | Longest common subsequence using DP |
+| `cpp/coin_change_dp.cpp` | Minimum coins problem using DP |
+| `cpp/n_queens.cpp` | N-Queens problem using backtracking |
+| `cpp/trie_insert_search.cpp` | Trie insert and search for words |
 
 ## How to run
 
