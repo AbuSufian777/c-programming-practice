@@ -54,9 +54,9 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 
 ## How to run
 
-Compile with GCC: `gcc series_sum.c -o series_sum` then run `./series_sum`.
+Compile with GCC: `gcc series_sum.c -o series_sum` then run `./series_sum`
 
-For C++ programs, use `g++` instead of `gcc`.
+For the C++ programs, compile with G++: `g++ cpp/merge_sort.cpp -o merge_sort` then run `./merge_sort`
 
 ## Author
 
