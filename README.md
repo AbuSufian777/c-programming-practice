@@ -49,6 +49,8 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `cpp/coin_change_dp.cpp` | Minimum coins problem using DP |
 | `cpp/n_queens.cpp` | N-Queens problem using backtracking |
 | `cpp/trie_insert_search.cpp` | Trie insert and search for words |
+| `matrix_addition.c` | Adds two 3x3 matrices |
+| `cpp/tower_of_hanoi.cpp` | Tower of Hanoi problem using recursion |
 
 ## How to run
 
