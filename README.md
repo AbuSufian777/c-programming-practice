@@ -1,6 +1,6 @@
 # C Programming Practice
 
-Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) at United International University.
+Beginner-friendly C programs I wrote while learning Structured Programming Language (SPL) as a CSE student and Open Learner.
 
 ## Programs
 
@@ -64,4 +64,4 @@ For the C++ programs, compile with G++: `g++ cpp/merge_sort.cpp -o merge_sort` t
 
 ## Author
 
-Abu Sufian — CSE Student, United International University
+Abu Sufian — CSE Student | Open Learner
