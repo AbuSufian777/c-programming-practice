@@ -32,6 +32,10 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `cpp/binary_search.cpp` | Searches a sorted array using binary search |
 | `cpp/selection_sort.cpp` | Sorts numbers using selection sort |
 | `cpp/stack_class.cpp` | Stack implemented with a class (push, pop, peek) |
+| `prime_sieve.c` | Lists prime numbers up to a limit using the sieve method |
+| `binary_search_recursive.c` | Searches a sorted array using recursive binary search |
+| `selection_sort.c` | Sorts numbers using selection sort |
+| `cpp/insertion_sort.cpp` | Sorts numbers using insertion sort |
 | `cpp/queue_class.cpp` | Queue implemented with a class (enqueue, dequeue) |
 | `cpp/linked_list.cpp` | Singly linked list with insert and delete |
 | `cpp/merge_sort.cpp` | Sorts numbers using merge sort (divide and conquer) |
