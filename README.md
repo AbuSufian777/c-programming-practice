@@ -55,6 +55,8 @@ Beginner-friendly C programs I wrote while learning Structured Programming Langu
 | `cpp/trie_insert_search.cpp` | Trie insert and search for words |
 | `matrix_addition.c` | Adds two 3x3 matrices |
 | `cpp/tower_of_hanoi.cpp` | Tower of Hanoi problem using recursion |
+| `matrix_transpose.c` | Transpose of a matrix (rows become columns) |
+| `cpp/floyd_warshall.cpp` | All-pairs shortest paths using Floyd-Warshall |
 
 ## How to run
 
