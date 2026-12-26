@@ -1,14 +1,18 @@
 #include <stdio.h>
 
 int main() {
-    int num, i, isPrime = 1;
+    long long num, i;
+    int isPrime = 1;
     printf("Enter a number: ");
-    scanf("%d", &num);
+    if (scanf("%lld", &num) != 1) {
+        printf("Please enter a whole number.\n");
+        return 1;
+    }
     if (num <= 1) isPrime = 0;
-    for (i = 2; i * i <= num; i++) {
+    for (i = 2; i <= num / i; i++) {
         if (num % i == 0) { isPrime = 0; break; }
     }
-    if (isPrime) printf("%d is a prime number\n", num);
-    else printf("%d is not a prime number\n", num);
+    if (isPrime) printf("%lld is a prime number\n", num);
+    else printf("%lld is not a prime number\n", num);
     return 0;
 }
