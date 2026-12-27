@@ -6,12 +6,22 @@ int main() {
     int a[10][10], t[10][10];
 
     printf("Enter rows and columns: ");
-    scanf("%d %d", &r, &c);
+    if (scanf("%d %d", &r, &c) != 2) {
+        printf("Please enter two whole numbers.\n");
+        return 1;
+    }
+    if (r < 1 || r > 10 || c < 1 || c > 10) {
+        printf("Rows and columns must be between 1 and 10.\n");
+        return 1;
+    }
 
     printf("Enter the elements:\n");
     for (i = 0; i < r; i++) {
         for (j = 0; j < c; j++) {
-            scanf("%d", &a[i][j]);
+            if (scanf("%d", &a[i][j]) != 1) {
+                printf("Please enter whole numbers only.\n");
+                return 1;
+            }
         }
     }
 
