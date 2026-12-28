@@ -1,21 +1,23 @@
-// Calculates the sum of the digits of a number.
-// Sample: input 3291 -> digit sum = 3 + 2 + 9 + 1 = 15
 #include <stdio.h>
 
-int main()
-{
-    int num, d, sum = 0;
+int main() {
+    long long num;
+    long long d;
+    long long sum = 0;
 
     printf("Enter a number: ");
-    scanf("%d", &num);
-
-    while (num != 0)
-    {
-        d = num % 10;   // last digit
-        sum += d;
-        num = num / 10; // remove last digit
+    if (scanf("%lld", &num) != 1) {
+        printf("Please enter a whole number.\n");
+        return 1;
     }
-
-    printf("Sum of digits = %d\n", sum);
+    if (num < 0) {
+        num = -num;
+    }
+    while (num != 0) {
+        d = num % 10;
+        sum += d;
+        num = num / 10;
+    }
+    printf("Sum of digits = %lld\n", sum);
     return 0;
 }
