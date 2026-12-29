@@ -3,7 +3,10 @@
 int main() {
     int year;
     printf("Enter a year: ");
-    scanf("%d", &year);
+    if (scanf("%d", &year) != 1 || year < 1) {
+        printf("Please enter a positive year.\n");
+        return 1;
+    }
     if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0))
         printf("%d is a leap year\n", year);
     else
