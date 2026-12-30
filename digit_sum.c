@@ -10,11 +10,9 @@ int main() {
         printf("Please enter a whole number.\n");
         return 1;
     }
-    if (num < 0) {
-        num = -num;
-    }
     while (num != 0) {
         d = num % 10;
+        if (d < 0) d = -d;
         sum += d;
         num = num / 10;
     }
