@@ -3,7 +3,7 @@
 int main() {
     int a, b, c, largest;
     printf("Enter three numbers: ");
-    scanf("%d %d %d", &a, &b, &c);
+    if (scanf("%d %d %d", &a, &b, &c) != 3) { printf("Please enter three whole numbers.\n"); return 1; }
     largest = a;
     if (b > largest) largest = b;
     if (c > largest) largest = c;
