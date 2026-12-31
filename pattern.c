@@ -8,8 +8,14 @@
 
 int main()
 {
-    int n = 5;
+    int n;
     int i, j;
+
+    printf("Enter number of rows: ");
+    if (scanf("%d", &n) != 1 || n < 1 || n > 50) {
+        printf("Please enter a whole number from 1 to 50.\n");
+        return 1;
+    }
 
     for (i = 1; i <= n; i++)
     {
