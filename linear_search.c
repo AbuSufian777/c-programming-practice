@@ -7,7 +7,10 @@ int main() {
     int target, i, found = -1;
 
     printf("Enter the number to search: ");
-    scanf("%d", &target);
+    if (scanf("%d", &target) != 1) {
+        printf("Please enter a whole number.\n");
+        return 1;
+    }
 
     for (i = 0; i < n; i++) {
         if (arr[i] == target) {
