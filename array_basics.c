@@ -4,7 +4,7 @@
 int main()
 {
     int arr[5] = {5, 12, 7, 20, 3};
-    int n = 5;
+    int n = sizeof(arr) / sizeof(arr[0]);
     int sum = 0;
     int max = arr[0];
     int evenCount = 0;
