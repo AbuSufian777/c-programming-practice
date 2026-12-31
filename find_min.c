@@ -19,7 +19,10 @@ int main()
     int num1, num2;
 
     printf("Enter two numbers: ");
-    scanf("%d %d", &num1, &num2);
+    if (scanf("%d %d", &num1, &num2) != 2) {
+        printf("Please enter two whole numbers.\n");
+        return 1;
+    }
 
     printf("Min = %d\n", FindMin(num1, num2));
     return 0;
